@@ -21,8 +21,8 @@
     "tailwind-merge": "^2.5.5",
     "tailwindcss-animate": "^1.0.7",
     "tw-animate-css": "latest",
-    "viem": "latest",
-    "wagmi": "latest"
+    "viem": "^2.58.10",
+    "wagmi": "^3.7.12"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
@@ -31,6 +31,6 @@
     "@types/react-dom": "^19",
     "postcss": "^8.5.32",
     "tailwindcss": "4.3.5",
-    "typescript": "^5"
+    "typescript": "^5.9.3"
   }
 }
